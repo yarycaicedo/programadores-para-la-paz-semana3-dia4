@@ -1,21 +1,16 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
-Escribe una reflexión de 6 a 8 líneas respondiendo:
-
-¿Por qué es importante organizar la información comunitaria en listas claras, revisables y fáciles de entender?
-
-En tu respuesta menciona al menos dos de estas ideas:
-
-- participación ciudadana
-- claridad de la información
-- transparencia
-- seguimiento comunitario
-- prevención de desinformación
-- confianza
-- lenguaje claro
+Nombre del estudiante: Yary Caicedo
+Fecha: 04/05/2026
+Nombre de la rama: yary_caicedo
 
 Respuesta:
+Organizar la información comunitaria en listas claras es fundamental para garantizar 
+la transparencia en los procesos participativos. Cuando la información está ordenada, 
+las personas pueden revisarla fácilmente y confiar en que nada está oculto.
+La claridad de la información permite que más personas entiendan lo que se está 
+comunicando, lo que fortalece la participación ciudadana y reduce el riesgo de 
+malentendidos o desinformación.
+Además, las listas organizadas facilitan el seguimiento comunitario de propuestas 
+y compromisos, permitiendo verificar que se estén cumpliendo con el tiempo.
+En resumen, una comunidad bien informada con datos claros y accesibles es una 
+comunidad más unida, participativa y capaz de tomar mejores decisiones colectivas.
